@@ -103,7 +103,7 @@ dependencies = [
   "yamlcore==0.1.1",
 ]
 optional-dependencies.develop = [
-  "mypy<2.5",
+  "mypy<2.6",
   "poethepoet<1",
   "pyproject-fmt<3",
   "ruff==0.17.*",
